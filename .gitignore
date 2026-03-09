@@ -1,0 +1,27 @@
+# C++ / Qt Build Artifacts
+build/
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# Qt specific
+*.ui
+*.moc
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Executables
+WebcamReceiver
+WebcamServer
+*autogen*
